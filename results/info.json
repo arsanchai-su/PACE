@@ -1,0 +1,30 @@
+{
+ "n_cells": 124,
+ "n_policies": 69,
+ "PACE": [
+  "varDQ",
+  "gam",
+  "Q2",
+  "IRmin"
+ ],
+ "ALLF": [
+  "minDQ",
+  "varDQ",
+  "slope",
+  "icpt",
+  "Q2",
+  "ct5",
+  "Tint",
+  "IRmin",
+  "dIR",
+  "skewDQ",
+  "kurtDQ",
+  "dQmax",
+  "gam",
+  "C1",
+  "Q1",
+  "C2",
+  "Cavg",
+  "Cw2"
+ ]
+}
